@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/submodules/">
+    <Project Path="submodules/Upsilon.Ecosystem/Upsilon/Common/Forms/Upsilon.Common.Forms.csproj" />
+    <Project Path="submodules/Upsilon.Ecosystem/Upsilon/Common/Library/Upsilon.Common.Library.csproj" />
+  </Folder>
+  <Project Path="Statistics/Statistics.csproj" />
+</Solution>

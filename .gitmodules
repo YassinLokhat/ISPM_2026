@@ -1,0 +1,3 @@
+[submodule "submodules/Upsilon.Ecosystem"]
+	path = submodules/Upsilon.Ecosystem
+	url = https://github.com/YassinLokhat/Upsilon.Ecosystem.git
