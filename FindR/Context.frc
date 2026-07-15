@@ -1,0 +1,24 @@
+{
+  "WorkingDirectory": "D:\\Projects",
+  "MaximumFileSize": 1000,
+  "FilterContainer": {
+    "IncludeFileDirectoryFilter": {
+      "Criteria": ""
+    },
+    "IncludeFileNameFilter": {
+      "Criteria": ""
+    },
+    "IncludeFileExtentionFilter": {
+      "Criteria": ""
+    },
+    "ExcludeFileDirectoryFilter": {
+      "Criteria": ""
+    },
+    "ExcludeFileNameFilter": {
+      "Criteria": ""
+    },
+    "ExcludeFileExtentionFilter": {
+      "Criteria": ""
+    }
+  }
+}
